@@ -27,6 +27,10 @@ POS = {  # sigla: (linhas, sub) — "|" quebra a linha
     'crcv': ('Crédito Rural,|Cooperativismo|e Vendas', ''),
     'gpdca': ('Gestão de Pessoas e|Desenvolvimento|de Carreira no|Agronegócio', ''),
     'mva': ('Marketing e Vendas|no Agronegócio', ''),
+    'nm': ('Nutrição de|Monogástricos', ''),
+    'dsa': ('Defesa|Sanitária Animal', ''),
+    'mf': ('Medicina|Felina', ''),
+    'ativ': ('Anestesiologia e|Terapia Intensiva|Veterinária', ''),
 }
 ALTURA_OVERLAY, TOPO_OVERLAY = 99, 24  # com sombra: texto sólido de ~88 px a ~31 px do topo
 PAD = 40
@@ -101,7 +105,7 @@ def nome(s):
 
 if __name__ == '__main__':
     if sys.argv[1:] == ['--teste']:
-        assert nome('PS') == 'Produção de Suínos' and len(POS) == 19
+        assert nome('PS') == 'Produção de Suínos' and len(POS) == 23
         import re  # os nomes daqui têm que ser os do regras/marca.md (já divergiu uma vez: CMMV)
         md = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'regras', 'marca.md'), encoding='utf-8').read()
         oficial = {s.lower(): n.strip() for s, n in re.findall(r'^\| ([A-Z]+) \| ([^|]+) \| (?:PPGVET|PPG) \|', md, re.M)}

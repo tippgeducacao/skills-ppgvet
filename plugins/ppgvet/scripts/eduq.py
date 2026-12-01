@@ -455,9 +455,9 @@ def teste():
     portao.REGISTRO = Path(tempfile.mkdtemp()) / "conferencias.jsonl"  # o teste não suja o registro de verdade
     assert pos_da_ficha({"pos": "NGB"}) == ("Nutrição e Gestão de Bovinos", "PPGVET")
     assert pos_da_ficha({"pos": "nutricao e gestao de bovinos"})[1] == "PPGVET"
-    assert pos_da_ficha({"pos": "Medicina Felina", "marca": "PPGVET"}) == ("Medicina Felina", "PPGVET")
+    assert pos_da_ficha({"pos": "Pós Fictícia de Teste", "marca": "PPGVET"}) == ("Pós Fictícia de Teste", "PPGVET")
     try:
-        pos_da_ficha({"pos": "Medicina Felina"})
+        pos_da_ficha({"pos": "Pós Fictícia de Teste"})
         raise AssertionError("pós fora do marca.md sem marca tem que parar")
     except SystemExit as e:
         assert "marca" in str(e)
@@ -478,7 +478,7 @@ def teste():
         foto = Image.new("RGB", (1800, 1200), (70, 95, 60))
         ImageDraw.Draw(foto).rectangle((0, 0, 1800, 400), fill=(220, 228, 232))  # céu claro: o véu tem que segurar a letra
         foto.save(f"{d}/tema.jpg")
-        ficha = {"pos": "Medicina Felina", "marca": "PPG", "foto": "tema.jpg", "modulos": 1}
+        ficha = {"pos": "Pós Fictícia de Teste", "marca": "PPG", "foto": "tema.jpg", "modulos": 1}
         esperado = sorted(f"{a} - {t}.png" for a in ("CAPA PRINCIPAL", "ABERTURA", "MODULO 1", "MATERIAIS COMPLEMENTARES") for t in TAMANHOS)
         g = globals()  # o Photopea trava no meio: o PSD que saiu é apagado e o plano B faz o jogo inteiro
         reais = g["Sessao"], g["gerar_psd"]

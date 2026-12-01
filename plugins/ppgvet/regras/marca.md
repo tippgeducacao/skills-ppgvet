@@ -61,6 +61,10 @@ Tom de faixa com letra branca pequena: `#B84482` (o magenta oficial com letra br
 | MIFV | Medicina Integrativa e Fitoterapia Veterinária com Ênfase em Cães e Gatos | PPGVET | perguntar | `#B05CE6` | medicina integrativa veterinária, fitoterapia veterinária |
 | GIA | Gestão da Indústria de Alimentos Ênfase em Tecnologia e Inteligência Artificial | PPGVET | perguntar | `#E16E32` | — |
 | MVA | Marketing e Vendas no Agronegócio | PPGVET | perguntar | `#E0287D` | — |
+| NM | Nutrição de Monogástricos | PPGVET | perguntar | `#A35A00` | — |
+| DSA | Defesa Sanitária Animal | PPGVET | perguntar | `#1F5E8C` | — |
+| MF | Medicina Felina | PPGVET | perguntar | `#0E7490` | — |
+| ATIV | Anestesiologia e Terapia Intensiva Veterinária | PPGVET | perguntar | `#9B1C47` | — |
 | GCC | Gestão de Cooperativas de Crédito | PPG | PADRÃO | `#1E3A8A` | cooperativas de crédito, cooperativismo |
 | CRCV | Crédito Rural, Cooperativismo e Vendas | PPG | PADRÃO | `#FB6D2D` | crédito rural |
 | GPDCA | Gestão de Pessoas e Desenvolvimento de Carreira no Agronegócio | PPG | perguntar | `#4F46E5` | — |

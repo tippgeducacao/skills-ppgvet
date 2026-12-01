@@ -97,7 +97,7 @@ def main(o):
 if __name__ == '__main__':
     if sys.argv[1:] == ['--teste']:
         m = marcas()
-        assert m['PS'] == 'PPGVET' and m['GCC'] == 'PPG' and len(m) == 19, m
+        assert m['PS'] == 'PPGVET' and m['GCC'] == 'PPG' and len(m) == 23, m
         assert link('gcc', 'tema-x', True) == ('https://site.ppgeducacao.com.br/pos-gcc?utm_source=youtube-ppgvet&utm_medium=social'
                                                '&utm_campaign=live&utm_content=tema-x-qr-code#cronograma')
         print('ok')

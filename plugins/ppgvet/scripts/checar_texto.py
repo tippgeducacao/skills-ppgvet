@@ -42,7 +42,7 @@ def numeros_da_marca(texto):
     return ruins
 
 
-SIGLAS = ("RNGB", "NGB", "CMCB", "GPL", "SA", "PC", "PS", "CBEA", "CMMV", "QSAOA", "SUZ", "GPERA", "PPT", "MIFV", "GIA", "MVA",
+SIGLAS = ("RNGB", "NGB", "CMCB", "GPL", "SA", "PC", "PS", "CBEA", "CMMV", "QSAOA", "SUZ", "GPERA", "PPT", "MIFV", "GIA", "MVA", "NM", "DSA", "MF", "ATIV",
           "GCC", "CRCV", "GPDCA")  # as do regras/marca.md (o teste confere)
 COMENTE_OK = {}  # palavra -> perfil, só as que têm automação ligada (regras/oficio/copy.md); vazio até confirmar
 
