@@ -21,7 +21,7 @@ Outros Instagram da PPGVET: Aves e Suínos https://www.instagram.com/ppgvet.aves
 |---|---|---|
 | PPGVET | https://site.ppgvet.com.br/ | as pós da PPGVET (`/pos-<sigla>`) e as páginas dos podcasts |
 | PPG Educação | https://site.ppgeducacao.com.br/ | as pós da PPG (`/pos-<sigla>`) |
-| Escola | https://escoladeespecializacao.ppgvet.com.br/ | a Escola de Especialização |
+| Escola | https://academy.ppgvet.com.br/escola | a Escola de Especialização (na Academy desde 28/11/2026) |
 | Blog | https://blog.ppgvet.com.br/ | posts e materiais |
 | Linktree | https://links.ppgvet.com.br/ | o link da bio; os podcasts em `/podcasts` |
 | Aula gratuita | https://aula.ppgvet.com.br/ | a página de cada aula ao vivo gratuita |
