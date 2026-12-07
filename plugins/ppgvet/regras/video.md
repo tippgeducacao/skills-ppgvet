@@ -27,3 +27,13 @@ Lido pelas skills de vídeo, junto com o `nucleo.md`.
 - **Anúncio pago** [E]: além disso, 14% de cima, 35% de baixo e 6% dos lados sem texto nem logo (a Meta não publica mais os %: conferir na guia do Gerenciador; com aviso legal, 40% de baixo livres, `formatos.md`). Vídeo orgânico não precisa.
 - **Faixas dos Reels** (o `hf.py` já usa), de cima para baixo: rosto até ~y 900; legenda no peito, logo abaixo do queixo (topo em y 915), com contorno escuro; caixinha e cartões de y 1035 a ~1390; logo com 210 px de largura, de y 1470 a 1604. A chamada e os posts de cortes têm o layout deles (está em cada skill).
 - **Ritmo dos Reels:** o zoom muda no máximo a cada 5 s; os outros cortes ficam como jump cut no mesmo plano.
+
+## Conferir toda entrega
+Junto do passo 3 do `nucleo.md` (nota, `revisor-peca`):
+- todo texto que aparece na peça (cartão, pergunta, legenda, título) passa pelo `checar_texto.py` (`--tipo arte`) antes do render;
+- folha de quadros durante todo o tempo de cada gráfico (nada cobre nem encosta no rosto);
+- começo e fim transcritos de novo;
+- `"$PY" "$S/checar.py" entrega.mp4 [--srt legenda.srt] [--instagram [--story]] [--lufs <alvo da skill>] [--tol <podcast: 1>] [--rosto <y do texto mais alto>]`: volume (voz -16 LUFS; a skill diz se o alvo é outro), pico, os dois canais, cor, primeiro quadro, legenda, formato e queixo acima dos textos (Reels do `hf.py`: `--rosto 915`). FALHA barra a entrega: corrigir e rodar de novo. AVISO: olhar e decidir (tela preta prevista no fade é normal).
+
+## PC
+Todo render e transcrição dos scripts roda com prioridade baixa (`nice` no Mac, "abaixo do normal" no Windows): com o computador livre, usa a CPU toda; com a pessoa usando, cede a vez. Comando pesado rodado direto, fora dos scripts (`npx "$HF" render`), vai com `nice -n 10` na frente no Mac. Não usar `taskpolicy -b` (prende nos núcleos econômicos). O que demora vai em segundo plano. Um whisper por vez (ele já usa todos os núcleos); dá para renderizar um vídeo enquanto transcreve o próximo. Nunca vários renders pesados ao mesmo tempo.
