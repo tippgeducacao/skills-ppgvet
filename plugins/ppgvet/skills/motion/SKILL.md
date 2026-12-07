@@ -16,7 +16,7 @@ Se a pessoa chamou sem o material, explicar em poucas linhas:
 - **A peça:** abertura, vinheta, logo ou texto animado, explicativo; onde vai (story, Reels, YouTube, telão) e a duração.
 - **O texto exato** (ou os fatos: a skill `copy` escreve e confere) e a marca ou a pós.
 - **Som:** com música, só efeitos ou mudo.
-- Opcional: uma referência (link) do estilo.
+- Opcional: uma referência (link) do estilo. Sem ela, no nível padrão e no caprichado, o Claude traz de 3 a 5 da galeria Skillry antes do plano (`bancos-e-referencias.md`).
 - Exemplo: *"vinheta de 5 s com a logo da PPGVET para abrir os vídeos do YouTube, com som"*.
 
 ## Passo a passo

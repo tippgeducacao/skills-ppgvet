@@ -13,13 +13,14 @@ Copiar o como (paleta, ritmo, transição, entrada do texto, composição), nunc
 |---|---|---|
 | anúncio do setor (oferta, gancho, formato) | Meta Ad Library (https://www.facebook.com/ads/library, Brasil, todos os anúncios, termo do setor) | print: a pessoa busca no site, que é aberto e sem login. Só se o MCP `meta-ads` estiver conectado nesta máquina, o Claude lista os anúncios sozinho (`ads_library_search`) |
 | motion, ritmo, corte | Motionographer, Vimeo Staff Picks | Motionographer por link; Vimeo por print |
+| motion feito em código (vinheta, logo, transição, número, texto animado, explicativo) | galeria Skillry (https://skillry.dev/ai-videos/opus-5-5, filtro `?category=motion` ou `explainer`): vídeos feitos com Claude, cada um com o prompt | o Claude busca sozinho (site aberto, `robots.txt` libera) e lê o prompt de cada vídeo: tirar a técnica (tempo, curva, transição), trocar a fonte por Montserrat e as cores pelas do `marca.md`. Vídeo com imagem de IA (tag "AI image"): só a edição serve |
 | foto, direção de arte, design | Cosmos.so, Savee, Dribbble, Behance, Pinterest | Cosmos, Savee e Dribbble por link; Behance e Pinterest por print |
 | luz, cor e enquadramento de cinema | FilmGrab (grátis), ShotDeck (pago) | FilmGrab por link; ShotDeck por print |
 | Reels de concorrente | Instagram | print ou link do vídeo baixado com `baixar-video` (só para estudo) |
 
 Fluxo de 10 a 15 min (nível caprichado, ou quando pedirem):
 1. Perguntar peça, público e 3 palavras de clima; dizer onde buscar pela tabela.
-2. A pessoa junta de 6 a 12 referências (prints, links, vídeos).
+2. A pessoa junta de 6 a 12 referências (prints, links, vídeos). Em motion, o Claude já traz de 3 a 5 da galeria Skillry, com o link e o que tirar de cada uma.
 3. O Claude monta uma folha só (`ffmpeg tile`) e anota em cada uma: paleta (3 a 5 cores), tipografia, ritmo (cortes por segundo, entrada do texto), composição, luz; em anúncio, também gancho, oferta, prova e CTA.
 4. Devolve 2 ou 3 direções já nas cores do `marca.md`; a escolhida vira o roteiro do plano.
 
