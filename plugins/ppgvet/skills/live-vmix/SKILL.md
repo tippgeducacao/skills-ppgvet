@@ -52,6 +52,9 @@ Minúsculo, palavras com hífen, sem acento nem número, a partir do tema ("As p
 | `OVERLAYS/MOLDURA INSTA.png` | moldura do Instagram |
 | `OVERLAYS/TITULO.png` | título da pós no topo (duas pós: lado a lado) |
 | `LINKS IMPORTANTES.txt` | links do chat e do certificado |
+| `EMENTA <SIGLA>.pdf` (uma por pós) | ementa da pós, baixada do site dela (`/ementas/ementa-pos-<sigla>.pdf`) para a pasta da live |
+
+Sem ementa no site, o zip sai sem ela e o script avisa: dizer na entrega.
 
 **Conferir e dar nota** de 0 a 10 antes de entregar: moldura (rosto inteiro, sem cortar cabelo nem ombro, tema sem erro de grafia), QRs (lidos pelo script, link certo de cada pós), título da pós (nome oficial, cabe na moldura "uma pessoa"). Abaixo de 8: corrigir. Entregar: abrir a pasta, dizer o caminho do zip e a nota em uma linha.
 
