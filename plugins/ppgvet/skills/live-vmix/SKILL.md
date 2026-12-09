@@ -45,6 +45,7 @@ Minúsculo, palavras com hífen, sem acento nem número, a partir do tema ("As p
 ```
 "$PY" "$S/live_pacote.py" --pasta <pasta> --pos <sigla>[,<sigla 2>] --conteudo <slug>
 ```
+Sai `<aaaa-mm-dd>-live-<slug>.zip` na pasta da live (data tirada do nome da pasta).
 | no zip | o quê |
 |---|---|
 | `QR/QR CRONOGRAMA.png` (e `QR CRONOGRAMA 2.png` com duas pós) | QR do cronograma |

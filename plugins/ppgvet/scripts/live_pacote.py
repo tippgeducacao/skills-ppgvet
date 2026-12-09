@@ -4,7 +4,7 @@ uso: live_pacote.py --pasta <pasta da live> --pos <sigla>[,<sigla 2>] --conteudo
      live_pacote.py --teste
 Com 2 pós: QR CRONOGRAMA.png e QR CRONOGRAMA 2.png, e o título do topo com as duas lado a lado.
 A ementa de cada pós vem do site dela (/ementas/ementa-pos-<sigla>.pdf) e vai solta no zip (EMENTA <SIGLA>.pdf)."""
-import argparse, glob, os, sys, urllib.request, zipfile
+import argparse, glob, os, re, sys, urllib.request, zipfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from comum import acervo  # noqa: E402
 from live_qr import SITE, marcas  # noqa: E402
@@ -31,7 +31,15 @@ def baixar_ementa(s, pasta):
     return arq
 
 
+def nome_zip(pasta, c):
+    """<aaaa-mm-dd>-live-<slug>.zip, com a data da pasta live-<aaaa-mm-dd>-<slug>; pasta sem data: live-<slug>.zip"""
+    data = re.match(r'live-(\d{4}-\d{2}-\d{2})-', os.path.basename(os.path.normpath(pasta)))
+    return f'{data[1]}-live-{c}.zip' if data else f'live-{c}.zip'
+
+
 if sys.argv[1:] == ['--teste']:
+    assert nome_zip('/x/live-2027-02-02-tema-y/', 'tema-y') == '2027-02-02-live-tema-y.zip'
+    assert nome_zip('/x/outra', 'tema-y') == 'live-tema-y.zip'
     assert link_ementa('cbea') == 'https://site.ppgvet.com.br/ementas/ementa-pos-cbea.pdf'
     assert link_ementa('gcc') == 'https://site.ppgeducacao.com.br/ementas/ementa-pos-gcc.pdf'
     print('ok')
@@ -62,7 +70,7 @@ for s in siglas:
         ARQUIVOS[f'EMENTA {s.upper()}.pdf'] = ementa
 faltam = [k for k, v in ARQUIVOS.items() if not os.path.exists(v)]
 assert not faltam, f'faltam: {faltam}'
-z = f'{p}/live-{c}.zip'
+z = f'{p}/{nome_zip(p, c)}'
 with zipfile.ZipFile(z, 'w', zipfile.ZIP_DEFLATED) as f:
     for nome, arq in ARQUIVOS.items():
         f.write(arq, nome)
