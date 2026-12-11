@@ -43,34 +43,34 @@ Neutros: fundo claro `#FAF9FB`, texto e caixa escura `#1A1A1A`, branco `#FFFFFF`
 Tom de faixa com letra branca pequena: `#B84482` (o magenta oficial com letra branca dá 3,95:1 e reprova; usado na faixa "ESTAMOS AO VIVO" da moldura do Instagram da live).
 
 ## Pós (sigla, nome e moldura da aula curricular)
-| sigla | nome | marca | moldura | cor | busca (vai na legenda) |
-|---|---|---|---|---|---|
-| RNGB | Reprodução, Nutrição e Gestão de Bovinos | PPGVET | BOVINOS | `#580B55` | reprodução bovina |
-| NGB | Nutrição e Gestão de Bovinos | PPGVET | BOVINOS | `#00BEA0` | nutrição animal, nutrição de bovinos |
-| CMCB | Clínica Médica e Cirúrgica de Bovinos | PPGVET | BOVINOS | `#016752` | buiatria, clínica de bovinos |
-| GPL | Gestão na Pecuária Leiteira | PPGVET | BOVINOS | `#6E5A22` | pecuária leiteira |
-| SA | Sanidade Avícola | PPGVET | AVES | `#F94C56` | avicultura, sanidade avícola |
-| PC | Postura Comercial | PPGVET | AVES | `#DA4C00` | avicultura de postura |
-| PS | Produção de Suínos | PPGVET | SUÍNOS | `#974D8A` | suinocultura, produção de suínos |
-| CBEA | Comportamento e Bem-Estar Animal | PPGVET | PETFOOD | `#026E66` | comportamento animal, bem-estar animal |
-| CMMV | Cannabis Medicinal na Medicina Veterinária | PPGVET | PETFOOD | `#41A514` | cannabis veterinária, canabidiol veterinária |
-| QSAOA | Qualidade e Segurança de Alimentos de Origem Animal | PPGVET | QUALIDADE | `#086ED4` | inspeção de produtos de origem animal |
-| SUZ | Saúde Única e Zoonoses | PPGVET | QUALIDADE | `#004F5A` | saúde única, one health |
-| GPERA | Gestão de Pessoas e Extensão Rural na Agroindústria | PPGVET | PADRÃO | `#3C8246` | extensão rural |
-| PPT | Piscicultura e Produção de Tilápia | PPGVET | perguntar | `#0EA5E9` | — |
-| MIFV | Medicina Integrativa e Fitoterapia Veterinária com Ênfase em Cães e Gatos | PPGVET | perguntar | `#B05CE6` | medicina integrativa veterinária, fitoterapia veterinária |
-| GIA | Gestão da Indústria de Alimentos Ênfase em Tecnologia e Inteligência Artificial | PPGVET | perguntar | `#E16E32` | — |
-| MVA | Marketing e Vendas no Agronegócio | PPGVET | perguntar | `#E0287D` | — |
-| NM | Nutrição de Monogástricos | PPGVET | perguntar | `#A35A00` | — |
-| DSA | Defesa Sanitária Animal | PPGVET | perguntar | `#1F5E8C` | — |
-| MF | Medicina Felina | PPGVET | perguntar | `#0E7490` | — |
-| ATIV | Anestesiologia e Terapia Intensiva Veterinária | PPGVET | perguntar | `#9B1C47` | — |
-| GCC | Gestão de Cooperativas de Crédito | PPG | PADRÃO | `#1E3A8A` | cooperativas de crédito, cooperativismo |
-| CRCV | Crédito Rural, Cooperativismo e Vendas | PPG | PADRÃO | `#FB6D2D` | crédito rural |
-| GPDCA | Gestão de Pessoas e Desenvolvimento de Carreira no Agronegócio | PPG | perguntar | `#4F46E5` | — |
+| sigla | nome | marca | moldura | busca (vai na legenda) |
+|---|---|---|---|---|
+| RNGB | Reprodução, Nutrição e Gestão de Bovinos | PPGVET | BOVINOS | reprodução bovina |
+| NGB | Nutrição e Gestão de Bovinos | PPGVET | BOVINOS | nutrição animal, nutrição de bovinos |
+| CMCB | Clínica Médica e Cirúrgica de Bovinos | PPGVET | BOVINOS | buiatria, clínica de bovinos |
+| GPL | Gestão na Pecuária Leiteira | PPGVET | BOVINOS | pecuária leiteira |
+| SA | Sanidade Avícola | PPGVET | AVES | avicultura, sanidade avícola |
+| PC | Postura Comercial | PPGVET | AVES | avicultura de postura |
+| PS | Produção de Suínos | PPGVET | SUÍNOS | suinocultura, produção de suínos |
+| CBEA | Comportamento e Bem-Estar Animal | PPGVET | PETFOOD | comportamento animal, bem-estar animal |
+| CMMV | Cannabis Medicinal na Medicina Veterinária | PPGVET | PETFOOD | cannabis veterinária, canabidiol veterinária |
+| QSAOA | Qualidade e Segurança de Alimentos de Origem Animal | PPGVET | QUALIDADE | inspeção de produtos de origem animal |
+| SUZ | Saúde Única e Zoonoses | PPGVET | QUALIDADE | saúde única, one health |
+| GPERA | Gestão de Pessoas e Extensão Rural na Agroindústria | PPGVET | PADRÃO | extensão rural |
+| PPT | Piscicultura e Produção de Tilápia | PPGVET | perguntar | — |
+| MIFV | Medicina Integrativa e Fitoterapia Veterinária com Ênfase em Cães e Gatos | PPGVET | perguntar | medicina integrativa veterinária, fitoterapia veterinária |
+| GIA | Gestão da Indústria de Alimentos Ênfase em Tecnologia e Inteligência Artificial | PPGVET | perguntar | — |
+| MVA | Marketing e Vendas no Agronegócio | PPGVET | perguntar | — |
+| NM | Nutrição de Monogástricos | PPGVET | perguntar | — |
+| DSA | Defesa Sanitária Animal | PPGVET | perguntar | — |
+| MF | Medicina Felina | PPGVET | perguntar | — |
+| ATIV | Anestesiologia e Terapia Intensiva Veterinária | PPGVET | perguntar | — |
+| GCC | Gestão de Cooperativas de Crédito | PPG | PADRÃO | cooperativas de crédito, cooperativismo |
+| CRCV | Crédito Rural, Cooperativismo e Vendas | PPG | PADRÃO | crédito rural |
+| GPDCA | Gestão de Pessoas e Desenvolvimento de Carreira no Agronegócio | PPG | perguntar | — |
 
 A busca é o termo que o profissional digita (pesquisa de palavras-chave de nov/2026; "—" sem medida): entra na legenda, nunca só na hashtag. A coluna moldura é a tabela `MOLDURA` do `scripts/aula.py` (o script é quem manda). Sigla fora dela: perguntar qual moldura usar.
-A cor (código exato, do guia de marca) é detalhe da pós: uma cor de pós por peça, e a cor da marca continua a principal. **Letra em cima de qualquer cor** (da pós ou da marca): branca ou `#1A1A1A`, a de mais contraste; letra pequena no celular pede 4,5:1, grande 3:1 (o que é "grande" na peça de 1080 px: `oficio/design.md`). Sem a medida, a cor não leva texto.
+Pós não tem cor própria (dono, 11/12/2026): a peça da pós usa a cor da marca dela, magenta na PPGVET e azul na PPG. **Letra em cima de qualquer cor**: branca ou `#1A1A1A`, a de mais contraste; letra pequena no celular pede 4,5:1, grande 3:1 (o que é "grande" na peça de 1080 px: `oficio/design.md`). Sem a medida, a cor não leva texto.
 
 ## Texto
 

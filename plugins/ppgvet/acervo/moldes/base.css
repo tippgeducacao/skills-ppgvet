@@ -28,7 +28,7 @@ body{width:${w}px;height:${h}px;overflow:hidden;font-family:Montserrat;backgroun
   text-transform:uppercase;padding:24px 40px;border-radius:999px;line-height:1}
 .logo{display:block;height:auto}
 
-/* bloco "PÓS │ GRADUAÇÃO │ nome": a cor da pós no fio; no nome só quando lê (4,5:1) */
+/* bloco "PÓS │ GRADUAÇÃO │ nome": --pos é a cor da marca (pós sem cor própria); no nome só quando lê (4,5:1) */
 .lockup{display:flex;align-items:stretch;gap:24px}
 .lk-pg{display:flex;flex-direction:column;justify-content:center;line-height:.86}
 .lk-pos{font-weight:900;font-size:72px;letter-spacing:-.01em}

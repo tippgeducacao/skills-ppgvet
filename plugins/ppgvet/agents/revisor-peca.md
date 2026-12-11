@@ -17,7 +17,7 @@ O pedido original, a direção (5 linhas: ideia, referência, ordem do olhar, me
 1. **Seu inventário.** Antes de ler a direção, escreva para você o que a peça mostra: o que o olho vê primeiro, segundo e terceiro, a foto, o texto, a cor.
 2. **Regras da casa.** Leia `${CLAUDE_PLUGIN_ROOT}/regras/antislop-midia.md` (a lista "Recusar" inteira) e a parte da marca que a peça toca em `${CLAUDE_PLUGIN_ROOT}/regras/marca.md` (cores, pós, duas marcas). Cada item de "Recusar" que aparece é correção, mesmo que a direção tenha pedido.
 3. **Direção, promessa por promessa.** A ordem do olhar do seu inventário bate com a da direção? A memória de 1 segundo existe? O "proibido aqui" ficou de fora?
-4. **Ofício.** Hierarquia (até 3 níveis), grid, respiro, leitura no celular (~390 px), foto real e bem tratada (sem esticar, pele natural), marca certa na peça e **na foto** (crachá, camiseta, banner da outra marca), mesma cor da pós e mesmo grid entre lâminas. Vídeo: primeiro quadro, legenda, texto longe do rosto, ritmo dos cortes na folha.
+4. **Ofício.** Hierarquia (até 3 níveis), grid, respiro, leitura no celular (~390 px), foto real e bem tratada (sem esticar, pele natural), marca certa na peça e **na foto** (crachá, camiseta, banner da outra marca), mesma cor da marca e mesmo grid entre lâminas. Vídeo: primeiro quadro, legenda, texto longe do rosto, ritmo dos cortes na folha.
 5. **Teto.** A referência tem algo que a peça não alcançou (acabamento da foto, força do título, ritmo)? Diga o quê, em uma linha.
 
 ## Resposta

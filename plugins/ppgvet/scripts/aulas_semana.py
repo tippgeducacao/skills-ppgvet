@@ -29,10 +29,10 @@ REL = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width=
 
 
 def pos_tabela():
-    """sigla -> (nome, marca, cor), da tabela de pós do regras/marca.md"""
+    """sigla -> (nome, marca, cor), da tabela de pós do regras/marca.md; a cor é a da marca (pós sem cor própria, 11/12/2026)"""
     t = MARCA_MD.read_text(encoding="utf-8")
-    return {s: (n.strip(), m, c) for s, n, m, c in
-            re.findall(r"^\| ([A-Z]+) \| ([^|]+) \| (PPGVET|PPG) \| [^|]+ \| `(#[0-9A-Fa-f]{6})` \|", t, re.M)}
+    return {s: (n.strip(), m, MARCA[m]["cor"]) for s, n, m in
+            re.findall(r"^\| ([A-Z]+) \| ([^|]+) \| (PPGVET|PPG) \| [^|]+ \| [^|]+ \|$", t, re.M)}
 
 
 def lum(h):
@@ -302,7 +302,8 @@ def folha(pngs, saida):
 
 def teste():
     tab = pos_tabela()
-    assert len(tab) >= 19 and tab["CBEA"] == ("Comportamento e Bem-Estar Animal", "PPGVET", "#026E66"), tab.get("CBEA")
+    assert len(tab) >= 19 and tab["CBEA"] == ("Comportamento e Bem-Estar Animal", "PPGVET", "#D24BA8"), tab.get("CBEA")
+    assert tab["GCC"][2] == "#1670C2"
     assert letra_sobre("#00BEA0") == ESCURO and letra_sobre("#026E66") == "#FFFFFF"
     assert max(contraste(c, "#DA4C00") for c in ("#FFFFFF", ESCURO)) < 4.5  # laranja da PC: vai com letra grande
     assert contraste("#FFFFFF", "#D24BA8") < 4.5 < contraste("#FFFFFF", ESCURO)

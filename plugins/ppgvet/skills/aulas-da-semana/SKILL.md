@@ -19,7 +19,7 @@ Se a pessoa chamou sem a lista (ou é a primeira vez), explicar em poucas linhas
 | lâmina | o que tem |
 |---|---|
 | capa | logo, "AULAS DA" fino, "SEMANA" grande na cor da marca, tarja escura com as datas ("23 a 25 de novembro", sem crase), "ARRASTA PARA O LADO" |
-| uma por aula | logo, "PÓS-GRADUAÇÃO" na cor da marca, tarja com o nome oficial da pós na cor oficial dela, foto do professor em cartão, caixa escura com o dia (sai da data) e o horário, titulação (só se comprovada) e nome, "AULA:" e o tema, "ARRASTA PARA O LADO" |
+| uma por aula | logo, "PÓS-GRADUAÇÃO" na cor da marca, tarja com o nome oficial da pós na cor da marca, foto do professor em cartão, caixa escura com o dia (sai da data) e o horário, titulação (só se comprovada) e nome, "AULA:" e o tema, "ARRASTA PARA O LADO" |
 
 - 1080x1350 (4:5): vale pelo app e pelo agendador do sistema.
 - Uma pasta por marca: aula de pós da PPG sai num carrossel da PPG, com a logo e o azul da PPG (`marca.md`).

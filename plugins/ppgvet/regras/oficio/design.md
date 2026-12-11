@@ -62,13 +62,13 @@ Peça que cabe num molde sai do molde: mesmo sistema em toda a equipe, menos tem
 
 | molde | quando | formato |
 |---|---|---|
-| `kv` | peça-conceito da pós, lançamento, anúncio de imagem: foto real em cima, gancho em peso misto, rótulo na cor da pós | `feed` ou `anuncio` |
+| `kv` | peça-conceito da pós, lançamento, anúncio de imagem: foto real em cima, gancho em peso misto, rótulo na cor da marca | `feed` ou `anuncio` |
 | `professor` | entrada de professor, criativo de professor, anúncio: retrato real, nome com titulação comprovada, cargo e empresa | `feed` ou `anuncio` |
 | `carrossel-capa`, `-conteudo`, `-cta` | carrossel: tese sobre foto, uma ideia por lâmina (foto opcional), uma ação no fim em tom invertido | `carrossel` |
-| `story` | aviso de aula, live ou evento: data na cor da pós, foto de fundo | `story` ou `story-anuncio` |
+| `story` | aviso de aula, live ou evento: data na cor da marca, foto de fundo | `story` ou `story-anuncio` |
 | `thumb` | YouTube e podcast: rosto real, 3 a 6 palavras gigantes | `youtube` |
 
-- **Sistema:** PPGVET em fundo claro `#FAF9FB` (Jaleco Branco), PPG em fundo escuro `#1A1A1A` (Terno Escuro); peça com foto de fundo usa véu escuro e letra branca nas duas. Cor da pós no fio do bloco e na faixa do rótulo; no nome da pós só quando lê (o `molde.py` mede). Destaque do título (`[colchetes]`) na cor da marca, só em letra grande.
+- **Sistema:** PPGVET em fundo claro `#FAF9FB` (Jaleco Branco), PPG em fundo escuro `#1A1A1A` (Terno Escuro); peça com foto de fundo usa véu escuro e letra branca nas duas. Pós sem cor própria (11/12/2026): o fio do bloco, a faixa do rótulo e o nome da pós vão na cor da marca, o nome só quando lê (o `molde.py` mede). Destaque do título (`[colchetes]`) na cor da marca, só em letra grande.
 - **Anúncio (patrocinado):** `kv` ou `professor` em `anuncio` e `story` em `story-anuncio`, até 8 variações mudando só o gancho e a foto (o resto fica, para comparar).
 
 ## O que denuncia cara de IA ou de template

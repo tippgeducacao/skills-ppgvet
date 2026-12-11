@@ -47,6 +47,8 @@ def enfase(t, titulo=True):
 def tokens(marca, cor_pos):
     """cores do molde, todas do marca.md; texto colorido só onde o contraste passa (4,5:1 pequeno, 3:1 grande)"""
     m = MARCAS[marca]
+    if cor_pos == m["marca"]:  # pós sem cor própria (11/12/2026): com letra em cima vai o tom de faixa (4,5:1 com branco)
+        cor_pos = m["faixa"]
     le = lambda cor, fundo, minimo, senao: cor if contraste(cor, fundo) >= minimo else senao
     return dict(marca=m["marca"], acao=m["acao"], faixa=m["faixa"], pos=cor_pos, sobre_pos=letra_sobre(cor_pos),
                 claro=CLARO, escuro=ESCURO, pos_texto_claro=le(cor_pos, CLARO, 4.5, ESCURO),
@@ -197,9 +199,10 @@ def teste():
     portao.REGISTRO = Path(tempfile.mkdtemp()) / "conferencias.jsonl"  # o teste não suja o registro de verdade
     tab = pos_tabela()
     assert "PPGVET ou PPG" in montar({"molde": "kv"}, {"pos": "NGB", "marca": "Escola"}, tab)[2][0]
-    t = tokens("PPGVET", tab["SA"][2])  # vermelho da SA não lê em letra pequena no fundo claro
-    assert t["pos_texto_claro"] == ESCURO and t["pos_texto_escuro"] == tab["SA"][2]
-    assert tokens("PPGVET", tab["CMCB"][2])["pos_texto_claro"] == tab["CMCB"][2]
+    t = tokens("PPGVET", tab["SA"][2])  # a pós usa a marca; faixa e texto no tom que lê com branco
+    assert tab["SA"][2] == "#D24BA8" and t["pos"] == "#B84482" and t["sobre_pos"] == "#FFFFFF"
+    assert tokens("PPG", tab["GCC"][2])["pos"] == "#1670C2"
+    assert tokens("PPGVET", "#016752")["pos_texto_claro"] == "#016752"  # cor escura lê: fica
     assert enfase("[Formule] dietas <já>") == "<b>Formule</b> dietas &lt;já&gt;"
     assert enfase("é **prática** [x]", titulo=False) == "é <b>prática</b> [x]"
     assert montar({"molde": "kv", "rotulo": "x", "titulo": "y"}, {"pos": "NGB"}, tab)[2] == ["kv: falta foto"]

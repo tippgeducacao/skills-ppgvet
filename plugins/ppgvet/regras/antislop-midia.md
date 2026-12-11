@@ -37,6 +37,6 @@ Cinco linhas, decididas antes de abrir o arquivo. Peça de molde (`acervo/moldes
 |---|---|
 | o que se mede | o script do meio sem FALHA; o portão do fim do turno (`scripts/portao.py`) lembra o que ficou reprovado |
 | no celular | a peça a ~390 px de largura: o título lê em 1 segundo? |
-| lado a lado | carrossel, pacote e cortes numa folha só: mesmo grid, mesma cor da pós, ritmo |
+| lado a lado | carrossel, pacote e cortes numa folha só: mesmo grid, mesma cor da marca, ritmo |
 | olho de fora | padrão e caprichado: o agente `ppgvet:revisor-peca` com a peça, a direção e a referência (rodadas e saída: `nucleo.md`) |
 | teste do nome | trocou a marca e a peça continua valendo? Refazer a ideia |
