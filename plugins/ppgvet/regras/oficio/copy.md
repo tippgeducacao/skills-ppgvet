@@ -24,7 +24,7 @@ Lido pela skill `copy` e por toda peça com texto (arte, legenda, WhatsApp, anú
 |---|---|---|
 | não sabe que tem o problema | a cena da profissão (identificação, humor) | Reels de campo |
 | sente a dor | a dor em cena e a saída pela prática | post de pós, anúncio |
-| conhece a solução, compara | a prova: professor com cargo e empresa, aula prática, Nota 5 no MEC, 12.000+ alunos ativos | carrossel de pós, anúncio de remarketing |
+| conhece a solução, compara | a prova: professor com cargo e empresa, aula prática, certificado pela ESPD (credenciada no MEC), 12.000+ alunos ativos | carrossel de pós, anúncio de remarketing |
 | já quer a nossa | a oferta e a ação: data, vaga, link | aula da semana, WhatsApp, último dia |
 
 - **Mercado saturado** (Schwartz, sofisticação de mercado [L]): pós é um mercado em que promessa solta não convence. Todo superlativo vem com o **como** (aula no campo, professor que faz isso hoje) ou com o número do `marca.md`.
