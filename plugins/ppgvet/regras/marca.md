@@ -6,7 +6,7 @@ Adaptado do guia de marca da PPGVET para vídeo, arte e texto (o guia é o dono;
 - **PPGVET** (veterinária) e **PPG Educação** (gestão e cooperativismo). Peça da PPG leva a marca da PPG (logo, azul, encerramento); peça da PPGVET, a da PPGVET. O que é da PPGVET (evento, vaga, podcast) é peça da PPGVET.
 - **Exceções (decisão do usuário):** live (vMix e moldura do Instagram) e chamada saem sempre com a marca PPGVET, também nas pós da PPG; a aula curricular abre com a intro PPGVET e o card diz "Professor(a) do Grupo PPG Educação"; a moldura de intro de aula leva as duas marcas.
 - **Capas da Eduq** (portal do aluno, do Grupo PPG): logo PPG Educação em todas, inclusive nas pós da PPGVET; o visual é o do PSD da equipe (modelos em `<artes>/eduq/modelos`, preparo na skill `capas-eduq`, preenchido pelo `scripts/eduq.py`); nas pós da PPG, fundo `#0080F6` e pílula `#047FEF` no lugar do verde (sRGB, conferidos pixel a pixel na capa publicada de Crédito Rural em 25/11/2026; com a textura do PSD a pílula sai como a da equipe); no plano B (sem o Photopea) a capa principal usa as peças fixas tiradas do mesmo PSD (na mesma pasta), com a mesma pílula.
-- Os podcasts (SuinoCast, O Aviário, +Rúmen e PetFood) são da PPGVET. A PPG não tem podcast de veterinária.
+- Os podcasts (SuinoCast, O Aviário, +Rúmen e Mundo Pet, que era PetFood até 30/12/2026) são da PPGVET. A PPG não tem podcast de veterinária.
 
 ## Peças do pacote (pasta `acervo/`, nos roteiros `acervo:<caminho>`)
 | peça | arquivo | quando usar |
@@ -15,7 +15,7 @@ Adaptado do guia de marca da PPGVET para vídeo, arte e texto (o guia é o dono;
 | ícone PPGVET | `logos/ppgvet/ppgvet-icon-180.png` (também `-64` e `.svg`) | ícone da caixinha de pergunta, avatar |
 | logo PPG Educação | `logos/ppg/logo-ppg-educacao.png` (fundo escuro: `-branco`) | vídeo da marca PPG |
 | ícone PPG | `logos/ppg/icone-ppg.png` (fundo escuro: `-branco`) | ícone da caixinha em vídeo PPG |
-| podcasts | `logos/podcasts/<suinocast, oaviario, maisrumen, petfood>/`: `logo-<podcast>.png`, `logo-<podcast>-mono.png`, `icone-<podcast>.png` (e as variações `-branco`, `-vazado`, `-balao`) | vídeo, corte ou chamada de episódio do podcast |
+| podcasts | `logos/podcasts/<suinocast, oaviario, maisrumen, mundopet>/` (`petfood` é a logo antiga): `logo-<podcast>.png`, `logo-<podcast>-mono.png`, `icone-<podcast>.png` (e as variações `-branco`, `-vazado`, `-balao`) | vídeo, corte ou chamada de episódio do podcast |
 | encerramento PPGVET | `logos-animadas/encerramento-ppgvet-vertical.mp4` (1080x1920, 6 s, "Mais que uma formação, uma transformação!") | fim de vídeo vertical PPGVET. Com música, o som da logo sai |
 | encerramento PPG (logo 3D PPG) | `logos-animadas/encerramento-ppg-vertical.mp4` (1080x1920, 6 s) | fim de vídeo vertical PPG |
 | logo 3D PPGVET | `logos-animadas/logo-ppgvet-horizontal.mp4` (1920x1080, 15 s, mudo) | abertura e fim de vídeo horizontal |
@@ -30,7 +30,7 @@ Adaptado do guia de marca da PPGVET para vídeo, arte e texto (o guia é o dono;
 | títulos das pós | `titulos-pos/titulo-pos-<sigla>.png` (cinza e magenta, 4x) e `-branco.png`; gerados por `scripts/live_titulos.py` | live, arte, qualquer peça com o nome da pós |
 | peças da live | `live/`: `titulos-overlay/titulo-live-<sigla>.png` (vMix, topo), `moldura-insta.html` (modelo) e `moldura-insta-exemplo.png`, `qr-live.html`, `molduras-vmix/` (uma pessoa, duas pessoas, slides) | skill `live-vmix` |
 | efeitos sonoros | `sons/<interface, transicao, impacto, foley>/<nome>.wav`; origem e licença em `sons/ORIGEM.md` | qualquer vídeo com sound design (`regras/oficio/som.md`) |
-| mascotes dos podcasts | `mascotes/<suinocast, oaviario, maisrumen, petfood>/mascote-<podcast>-<pose>.webp` | skill `patrocinador-podcast` |
+| mascotes dos podcasts | `mascotes/<suinocast, oaviario, maisrumen, mundopet>/mascote-<podcast>-<pose>.webp` (`petfood` tem a logo antiga no peito) | skill `patrocinador-podcast` |
 | fontes | `fontes/`: Montserrat (tudo), Lexend Exa e Artegra Sans (só o card do professor da aula curricular: exceção à regra "só Montserrat", com licença confirmada pelo usuário) | os scripts já usam |
 
 | marca | principal | ação | destaque na legenda (só vídeo) |

@@ -91,5 +91,5 @@ a white hen standing upright like a person, with a red comb and wattles, a yello
 ```
 Aceno da galinha: "waves one open wing: the wing rises beside his head and the white feathers spread and wave gently, never like a hand or a glove".
 
-**+Rúmen e PetFood**: escrever o bloco na 1ª vez, a partir do mascote (o que termina cada membro,
+**+Rúmen e Mundo Pet**: escrever o bloco na 1ª vez, a partir do mascote (o que termina cada membro,
 patches, capacete) no `roteiro.md` do trabalho e mandar para quem cuida do pacote incluir aqui.

@@ -77,7 +77,7 @@ Q=<pasta de rascunho>; mkdir -p "$Q/q" && "$FF" -v error -i <flow.mp4> -q:v 1 "$
 "$PY" "$S/patrocinador_acabamento.py" "$Q/q" "$Q/fx" <quadro-do-pouso ou 9999>
 "$PY" "$S/patrocinador_final.py" "$Q/fx" "$Q/fin" "$A/fontes/montserrat-bold.ttf" <logo-podcast> <logo-patrocinador> 3.6 "<linha 1>" "<linha 2>" <INTRO> <POUSO> <M0> <M1> <cor1> <cor2>
 ```
-- **Frase sempre** "Bem-vindos ao <Podcast>," / "<Patrocinador>!", no plural (mesmo se o pedido traz outra). O Aviário = "Bem-vindos ao Podcast O Aviário,"; SuinoCast = "Bem-vindos ao SuinoCast,"; +Rúmen = "Bem-vindos ao Mais Rúmen Podcast,"; PetFood: perguntar na 1ª vez. Cores da marca do patrocinador (linha 1 escura, nome na cor principal; hex sem `#`). Logo do podcast à esquerda, patrocinador à direita. Nome do patrocinador em cor clara: `VEU=0.88 FUNDO=F5F6F8` antes do comando.
+- **Frase sempre** "Bem-vindos ao <Podcast>," / "<Patrocinador>!", no plural (mesmo se o pedido traz outra). O Aviário = "Bem-vindos ao Podcast O Aviário,"; SuinoCast = "Bem-vindos ao SuinoCast,"; +Rúmen = "Bem-vindos ao Mais Rúmen Podcast,"; Mundo Pet: perguntar na 1ª vez. Cores da marca do patrocinador (linha 1 escura, nome na cor principal; hex sem `#`). Logo do podcast à esquerda, patrocinador à direita. Nome do patrocinador em cor clara: `VEU=0.88 FUNDO=F5F6F8` antes do comando.
 - Câmera: INTRO 24 (1 s parado de suspense) só se a cena começa vazia; com o mascote já em cena, 0. Aproxima até o POUSO (ou o fim da ação principal), afasta de M0 (gesto final) a M1 (ele para). Exemplos: `0 100 156 192` (mascote já em cena) e `24 53 92 150` (cena começa vazia). Achar os quadros na folha de conferência.
 - Sem queda: acabamento com 9999 (sem tranco). Não ampliar com Real-ESRGAN (vira plástico).
 
