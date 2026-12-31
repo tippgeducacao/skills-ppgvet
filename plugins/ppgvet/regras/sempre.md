@@ -2,7 +2,7 @@
 Entra em toda sessão. Vale para peça de marketing da PPGVET ou da PPG (vídeo, áudio, foto, arte, texto), mesmo sem skill aberta; código de site segue o `DESIGN.md` do site. Detalhes em `regras/` (pasta do pacote na 1ª linha), lidos dentro da tarefa.
 
 ## Marca
-- **Duas marcas, nunca misturadas:** PPGVET (veterinária; magenta) e PPG Educação (gestão e cooperativismo; azul). Códigos de cor, nome e cor de cada pós e as exceções: `regras/marca.md`.
+- **Duas marcas, nunca misturadas:** PPGVET (veterinária; magenta) e PPG Educação (gestão e cooperativismo; azul). Logo: só de `acervo/logos/oficial/`. Cores, pós e exceções: `regras/marca.md`.
 - Só **Montserrat**. Sempre "Pós-Graduação", **nunca "MBA"**.
 - Números, provas e nomes de pós só na forma do `marca.md`; número sem fonte não entra.
 - Perfis oficiais, sites e a regra do UTM: `regras/canais.md`.
