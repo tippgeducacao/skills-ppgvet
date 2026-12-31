@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="15.5 -9.5 1400 1219" fill="none"><defs>
+<clipPath id="a"><path d="M-300 -400H1041L390 1600H-300Z"/></clipPath><clipPath id="b"><path d="M1041 -400H1800V1600H390Z"/></clipPath>
+<mask id="mt" maskUnits="userSpaceOnUse" x="0" y="-20" width="1430" height="1240"><path fill="#fff" d="M0 -20H1430V1220H0Z"/><path clip-path="url(#a)" d="M836.3 711.4L1202.3 495.4A213 213 0 0 0 985.7 128.6L619.7 344.6A213 213 0 0 0 836.3 711.4Z" stroke="#000" stroke-width="216"/></mask>
+<mask id="mp" maskUnits="userSpaceOnUse" x="0" y="-20" width="1430" height="1240"><path fill="#fff" d="M0 -20H1430V1220H0Z"/><path clip-path="url(#b)" d="M445.3 1071.4L811.3 855.4A213 213 0 0 0 594.7 488.6L228.7 704.6A213 213 0 0 0 445.3 1071.4Z" stroke="#000" stroke-width="216"/></mask></defs>
+<path mask="url(#mt)" d="M445.3 1071.4L811.3 855.4A213 213 0 0 0 594.7 488.6L228.7 704.6A213 213 0 0 0 445.3 1071.4Z" stroke="#fff" stroke-width="158"/><path mask="url(#mp)" d="M836.3 711.4L1202.3 495.4A213 213 0 0 0 985.7 128.6L619.7 344.6A213 213 0 0 0 836.3 711.4Z" stroke="#fff" stroke-width="158"/></svg>
